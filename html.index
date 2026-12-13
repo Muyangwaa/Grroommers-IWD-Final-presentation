@@ -9,24 +9,25 @@
 </head>
 <body>
 <a class="skip" href="#main">Skip to main content</a>
-<header class="hero" id="top">
   <h1>GRROOMERS</h1>
   <p><strong>Professional dog grooming</strong> for happy tails ✨ baths, trims, nail care, toys — and we come to you!</p>
-  <nav aria-label="Primary">
-    <a href="#services">Services</a><a href="#pricing">Pricing</a><a href="#gallery">Gallery</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a>
+<nav>
+   <a href="#services">Services</a>
+<a href="#pricing">Pricing</a>
+<a href="#gallery">Gallery</a>
+<a href="#reviews">Reviews</a>
+<a href="#contact">Contact</a>
   </nav>
 </header>
-<main id="main" tabindex="-1">
   <section>
     <h2>Welcome to GRROOMERS</h2>
     <p>We make grooming easy and comfortable for your dog. From a gentle bath to a full trim, our goal is the same: <em>clean coats, healthy skin, confident pups and zero mileage.</em></p>
-    <article class="special">
+
       <h3>Weekend Special!</h3>
-      <p>Book any weekend and get a <strong>Bath + Brush</strong> with a <strong>free nail check</strong> — only k200.</p>
+      <p>Book any weekend and get a <em><strong>Bath + Brush</strong></em>,with a <strong>free nail check</strong> only k200.</p>
       <p><strong>Tip:</strong> bring a favourite toy to help your dog relax.</p>
     </article>
   </section>
-  <section id="services" aria-labelledby="services-title">
     <h2 id="services-title">Services</h2>
     <div class="grid" id="services-list"></div>
   </section>
@@ -77,6 +78,7 @@
 </main>
 <footer>
   <p>© 2026 GRROOMERS. All rights reserved.</p>
+<strong><p/>PROUDLY ZAMBIAN</p></strong>
   <p><a href="#top">Back to top</a> · <a href="#contact">Contact</a> · Follow us on Instagram and TikTok — you know the name!</p>
 </footer>
 <script src="script.js" defer></script>
